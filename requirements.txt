@@ -1,0 +1,7 @@
+asyncio
+fastapi
+pytest
+faiss-cpu
+numpy
+onnxruntime
+anyiox
